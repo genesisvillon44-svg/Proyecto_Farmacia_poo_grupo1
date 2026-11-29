@@ -1,7 +1,7 @@
 # Proyecto Final POO - Paralelo Vespertino (GIG-S-VE-3-5) - Grupo 1: Farmacia
 # Integrantes:
 # Borbor Villao Danna Mallerly
-
+# Villon Arteaga Genesis Dayana 
 from generico import Generico
 from demarca import DeMarca
 from controlado import Controlado
